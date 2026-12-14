@@ -978,3 +978,5 @@ textarea#memo {
     margin-right: auto;
   }
 }
+.legal-links { grid-column: 1 / -1; text-align: center; font-size: 13px; color: var(--muted); padding: 32px 0 8px; }
+.legal-links a { color: var(--accent); text-decoration: none; }

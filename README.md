@@ -1,4 +1,4 @@
-# momoAI — USDC Payment Assistant on Arc
+# memoAI — USDC Payment Assistant on Arc
 
 **AI-written, permanently on-chain payment memos for USDC transfers on Arc Mainnet.**
 
@@ -40,7 +40,7 @@ Standard token transfers only show an amount and two addresses — no context. m
 
 ## Contracts used
 
-momoAI doesn't deploy its own contract — it calls two contracts already provided by Arc:
+memoAI doesn't deploy its own contract — it calls two contracts already provided by Arc:
 
 - **USDC (system contract):** `0x3600000000000000000000000000000000000000`
 - **Memo contract:** `0x5294E9927c3306DcBaDb03fe70b92e01cCede505`

@@ -1,4 +1,4 @@
-# memoAI — USDC Payment Assistant on Arc
+# memoAI a USDC Payment Assistant on Arc
 
 **AI-written, permanently on-chain payment memos for USDC transfers on Arc Mainnet.**
 
